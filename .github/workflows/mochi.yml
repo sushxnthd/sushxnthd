@@ -21,4 +21,6 @@ jobs:
         with:
           name: Sushanth Dasari
           role: Founder at Kernellum
+          logo: kernellum.svg
+          color: '#257a43'
           fields: AI research, machine reasoning, design
